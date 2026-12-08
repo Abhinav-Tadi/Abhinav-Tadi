@@ -8,9 +8,9 @@
 
 ### A bit about me
 
-I completed an MSc in Data Science at the University of Nottingham (2026), after a Bachelor's in Computer Applications. I like building things end-to-end rather than just learning the theory - that's shown up as an internal analytics platform I built during an internship, and most recently, a fraud-detection API trained on 590K transactions and deployed end-to-end on AWS.
+I completed an MSc in Data Science at the University of Nottingham (2026), after a Bachelor's in Computer Applications. I like building things end-to-end rather than just learning the theory - most recently that was a fraud-detection API trained on 590K transactions and deployed end-to-end on AWS.
 
-I'm looking for entry-level Data Scientist / Junior ML Engineer roles - remote first, then India, open globally.
+I'm looking for entry-level Data Scientist / Junior ML Engineer roles - remote-first, India or globally.
 
 ---
 
@@ -33,13 +33,11 @@ I'm looking for entry-level Data Scientist / Junior ML Engineer roles - remote f
 
 ### 🚀 Selected projects
 
-**[E-Commerce Fraud Triage API](https://github.com/Abhinav-Tadi/ecommerce-fraud-triage-api)** - XGBoost fraud-triage API on 590K IEEE-CIS transactions, Dockerised and deployed on AWS Lambda + API Gateway, with 36 automated tests. I re-tested my own result: a time-ordered holdout gives 0.478 PR-AUC (chance 0.034, one-hot logistic baseline 0.198), against 0.869 on my original random split, which was optimistic. The deployed model is the original fit. [Re-evaluation notebook](https://github.com/Abhinav-Tadi/ecommerce-fraud-triage-api/blob/main/notebooks/02_time_split_evaluation.ipynb) | [Live demo](https://ecommerce-fraud-triage-api-f47dpfknvoth67u5b8hcoy.streamlit.app/)
+**[E-Commerce Fraud Triage API](https://github.com/Abhinav-Tadi/ecommerce-fraud-triage-api)** - XGBoost fraud-triage API on 590K IEEE-CIS transactions, Dockerised and deployed on AWS Lambda + API Gateway, with 36 automated tests. I re-tested my own result: a time-ordered holdout gives 0.478 PR-AUC (chance 0.034, one-hot logistic baseline 0.198), against 0.841 for the same pipeline on a random split. The deployed model is my original random-split fit. [Re-evaluation notebook](https://github.com/Abhinav-Tadi/ecommerce-fraud-triage-api/blob/main/notebooks/02_time_split_evaluation.ipynb) | [Live demo](https://ecommerce-fraud-triage-api-f47dpfknvoth67u5b8hcoy.streamlit.app/)
 
 **MSc Dissertation: Hierarchical Stochastic Epidemic Modelling** - Nested chain-binomial transmission models of the 1861 Hagelloch measles outbreak, fitted by maximum likelihood and Metropolis-Hastings MCMC, with a parametric bootstrap for boundary-parameter tests. Python, NumPy/SciPy. Code private; [full report (PDF)](https://github.com/Abhinav-Tadi/msc-reports/blob/main/Dissertation-Hagelloch-Epidemic-Modelling.pdf).
 
 **GeoLife Trajectory Clustering (MSc group project, team of 3)** - I built the distributed TRACLUS in PySpark and ran it on the full ~25M-point GeoLife dataset; the team benchmarked it against DBSCAN and K-Medoids (built by teammates) on a 2.5M-point subset. Code private; [full report (PDF)](https://github.com/Abhinav-Tadi/msc-reports/blob/main/GeoLife-TRACLUS-Report.pdf).
-
-**[Turing](https://github.com/Abhinav-Tadi/Turing)** - Internal data-analysis platform built during my TechVerse internship, taken from stakeholder requirements through development in a 3-month sprint. Python, Selenium.
 
 **[FIFA World Cup Dashboard, 1930–2014](https://github.com/Abhinav-Tadi/FIFA-World-Cup-1930-2014-Dashboard)** - One-page Power BI dashboard (5 visuals) on FIFA World Cup history: 20 tournaments and 836 matches. Guided BCA coursework project, built with a teammate.
 
